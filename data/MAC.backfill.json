@@ -36880,6 +36880,1374 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Austin Stief",
+      "number": "10",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Ben Marsh",
+      "number": "7",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Blake Scriber",
+      "number": "60",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Cole Coonrod",
+      "number": "87",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Derion Talbert",
+      "number": "80",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Jalen Bonds",
+      "number": "2",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Kaden Mayle",
+      "number": "78",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Khristian Zachary",
+      "number": "74",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Mason Holbrook",
+      "number": "93",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Mason Riggins",
+      "number": "86",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Michael Thacker",
+      "number": "52",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Ryan Eldridge",
+      "number": "65",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Sean Ward",
+      "number": "89",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Tobi Adewoyin",
+      "number": "2",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "player": "Zach Bandy",
+      "number": "75",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Austin Clay",
+      "number": "11",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Austyn Dendy",
+      "number": "1",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Dayln White",
+      "number": "57",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Elijah Durham-Smith",
+      "number": "52",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Ethan Kraatz",
+      "number": "58",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Isaiah Dawson",
+      "number": "6",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Jabari Mitchell",
+      "number": "36",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Jay Kastantin",
+      "number": "17",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Jeremiah Scoby",
+      "number": "0",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "JoJo Johnson",
+      "number": "2",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Jonathan Goins",
+      "number": "50",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Leo Kemp",
+      "number": "44",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Maddux Murphy",
+      "number": "75",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Pete Pendergest",
+      "number": "61",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Rico Garcia",
+      "number": "32",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Timothy Taylor Jr.",
+      "number": "55",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Trent Taylor",
+      "number": "84",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "player": "Winn Sharp",
+      "number": "18",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Angel Flores",
+      "number": "7",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Hunter Zirkle",
+      "number": "6",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Joey VanWetzinga",
+      "number": "95",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Korver Demma",
+      "number": "5",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Tommy McIntosh",
+      "number": "15",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Victor Earl",
+      "number": "8",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "player": "Xavier White",
+      "number": "11",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Dallas Elliott",
+      "number": "17",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Grant Mills",
+      "number": "51",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Greg Klingensmith",
+      "number": "78",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Jordan Washington",
+      "number": "0",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Joseph Griffin Jr.",
+      "number": "1",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Joshua Nobles",
+      "number": "2",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Justin Krueger",
+      "number": "9",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Romando Johnson",
+      "number": "92",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "T.Y. Harding",
+      "number": "2",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "William \"Pop\" Watson III",
+      "number": "5",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "William DePaepe",
+      "number": "98",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Zachary Betts",
+      "number": "17",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "player": "Zeraun Daniel",
+      "number": "38",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Ajon Bryant",
+      "number": "9",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Austin Aten",
+      "number": "94",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Bryson Summers",
+      "number": "71",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Carson Conklin",
+      "number": "17",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Curron Borders",
+      "number": "14",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Davis May",
+      "number": "68",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Derek Houston",
+      "number": "10",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Dylan Gooden",
+      "number": "17",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Dylan Spencer",
+      "number": "79",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Jack Hodge",
+      "number": "86",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Jackson Sharman",
+      "number": "8",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Jadakiss Vaokakala",
+      "number": "96",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Jiah Walls",
+      "number": "28",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Jordan Williams",
+      "number": "16",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Kyle Koontz",
+      "number": "82",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Naytel Mitchell",
+      "number": "25",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Richard McKay",
+      "number": "78",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Will Weber",
+      "number": "95",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "player": "Xavier Williams",
+      "number": "45",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
+      "week": 13,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -38088,6 +39456,46 @@
       "team": "Toledo",
       "opponent": "Ohio",
       "game_date": "2026-11-27",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Ball St.",
+      "opponent": "Central Mich.",
+      "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Bowling Green",
+      "opponent": "Massachusetts",
+      "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Central Mich.",
+      "opponent": "Ball St.",
+      "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Massachusetts",
+      "opponent": "Bowling Green",
+      "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Sacramento St.",
+      "opponent": "Hawaii",
+      "game_date": "2026-11-28",
       "label": "Game Day",
       "released_at": null
     }
