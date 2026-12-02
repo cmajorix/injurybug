@@ -1,6 +1,252 @@
 {
   "conference": "B12",
   "source_url": "https://app.hdintelligence.com/api/get-publish-public",
-  "records": [],
-  "team_reports": []
+  "records": [
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Austin Romaine",
+      "number": "15",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "LB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Cash Cleveland",
+      "number": "52",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Connor Carty",
+      "number": "61",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Jalen Jones",
+      "number": "6",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "WR",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "LaDamion Guyton",
+      "number": "32",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "OLB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Marcus Ramon-Edwards",
+      "number": "22",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "S",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Miquel Dingle Jr.",
+      "number": "21",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "S",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Peyton Morgan",
+      "number": "3",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "S",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Quinten Joyner",
+      "number": "0",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "RB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "player": "Wesley Smith",
+      "number": "40",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "LB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Utah",
+      "player": "Karson Kaufusi",
+      "number": "51",
+      "opponent": "Texas Tech",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Doubtful",
+          "status_raw": "Doubtful"
+        }
+      ],
+      "position": "DT",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "B12",
+      "team": "Utah",
+      "player": "Logan Castor",
+      "number": "65",
+      "opponent": "Texas Tech",
+      "game_date": "2026-12-04",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "LS",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    }
+  ],
+  "team_reports": [
+    {
+      "conference": "B12",
+      "team": "Texas Tech",
+      "opponent": "Utah",
+      "game_date": "2026-12-04",
+      "label": "Initial",
+      "released_at": "2026-12-02T03:00:00Z"
+    },
+    {
+      "conference": "B12",
+      "team": "Utah",
+      "opponent": "Texas Tech",
+      "game_date": "2026-12-04",
+      "label": "Initial",
+      "released_at": "2026-12-02T03:00:00Z"
+    }
+  ]
 }
