@@ -38314,6 +38314,291 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "AJ Kruah",
+      "number": "13",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "Amaris Williams",
+      "number": "17",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "Drew Bobo",
+      "number": "74",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "Kyron Jones",
+      "number": "31",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "Landon Roldan",
+      "number": "8",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "player": "Nate Frazier",
+      "number": "3",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Andre Cojoe",
+      "number": "77",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Brandon Baker",
+      "number": "73",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Colin Simmons",
+      "number": "1",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Hero Kanu",
+      "number": "93",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Hollywood Smothers",
+      "number": "2",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Kobe Black",
+      "number": "6",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Nick Townsend",
+      "number": "81",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Trevor Goosby",
+      "number": "74",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "player": "Zina Umeozulu",
+      "number": "19",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -42923,6 +43208,22 @@
       "opponent": "Tennessee",
       "game_date": "2026-11-28",
       "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "SEC",
+      "team": "Georgia",
+      "opponent": "Texas",
+      "game_date": "2026-12-05",
+      "label": "Initial",
+      "released_at": null
+    },
+    {
+      "conference": "SEC",
+      "team": "Texas",
+      "opponent": "Georgia",
+      "game_date": "2026-12-05",
+      "label": "Initial",
       "released_at": null
     }
   ]
