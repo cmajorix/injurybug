@@ -1,6 +1,366 @@
 {
   "conference": "ACC",
   "source_url": "https://app.hdintelligence.com/api/get-publish-public",
-  "records": [],
-  "team_reports": []
+  "records": [
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "CharMar Brown",
+      "number": "6",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "RB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Elija Lofton",
+      "number": "9",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "TE",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Jackson Cantwell",
+      "number": "79",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Joshua Moore",
+      "number": "3",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "WR",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Luka Gilbert",
+      "number": "88",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "TE",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Malachi Toney",
+      "number": "1",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "WR",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "player": "Romanas \"OJ\" Frederique Jr.",
+      "number": "29",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "DB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Aiden Hall",
+      "number": "21",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "LB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Dalton DeBoer",
+      "number": "69",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Devin Cook",
+      "number": "15",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "DB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Dylan Durbin",
+      "number": "77",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Gio Lopez",
+      "number": "3",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "QB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Landon Morris",
+      "number": "81",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "TE",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Langston Hardy",
+      "number": "11",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "DL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Rushaun Tongue",
+      "number": "6",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Doubtful",
+          "status_raw": "Doubtful"
+        }
+      ],
+      "position": "DB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Sydir Mitchell",
+      "number": "71",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "DL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Tolu Olajide",
+      "number": "55",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Probable",
+          "status_raw": "Probable"
+        }
+      ],
+      "position": "OL",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "player": "Ty Clark III",
+      "number": "4",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "week": null,
+      "updates": [
+        {
+          "label": "Initial",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": "RB",
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
+    }
+  ],
+  "team_reports": [
+    {
+      "conference": "ACC",
+      "team": "Miami (FL)",
+      "opponent": "Wake Forest",
+      "game_date": "2026-12-05",
+      "label": "Initial",
+      "released_at": "2026-12-03T01:00:00Z"
+    },
+    {
+      "conference": "ACC",
+      "team": "Wake Forest",
+      "opponent": "Miami (FL)",
+      "game_date": "2026-12-05",
+      "label": "Initial",
+      "released_at": "2026-12-03T01:00:00Z"
+    }
+  ]
 }
