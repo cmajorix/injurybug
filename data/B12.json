@@ -12,31 +12,12 @@
       "week": null,
       "updates": [
         {
-          "label": "Update 2",
+          "label": "Game Day",
           "status": "Out",
           "status_raw": "Out"
         }
       ],
       "position": "WR",
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
-    },
-    {
-      "conference": "B12",
-      "team": "Texas Tech",
-      "player": "LaDamion Guyton",
-      "number": "32",
-      "opponent": "Utah",
-      "game_date": "2026-12-04",
-      "week": null,
-      "updates": [
-        {
-          "label": "Update 2",
-          "status": "Probable",
-          "status_raw": "Probable"
-        }
-      ],
-      "position": "OLB",
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-publish-public"
     },
@@ -50,31 +31,12 @@
       "week": null,
       "updates": [
         {
-          "label": "Update 2",
+          "label": "Game Day",
           "status": "Out",
           "status_raw": "Out"
         }
       ],
       "position": "S",
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-publish-public"
-    },
-    {
-      "conference": "B12",
-      "team": "Texas Tech",
-      "player": "Wesley Smith",
-      "number": "40",
-      "opponent": "Utah",
-      "game_date": "2026-12-04",
-      "week": null,
-      "updates": [
-        {
-          "label": "Update 2",
-          "status": "Probable",
-          "status_raw": "Probable"
-        }
-      ],
-      "position": "LB",
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-publish-public"
     },
@@ -88,9 +50,9 @@
       "week": null,
       "updates": [
         {
-          "label": "Update 2",
-          "status": "Probable",
-          "status_raw": "Probable"
+          "label": "Game Day",
+          "status": "Game Time Decision",
+          "status_raw": "Game Time Decision"
         }
       ],
       "position": "DT",
@@ -107,9 +69,9 @@
       "week": null,
       "updates": [
         {
-          "label": "Update 2",
-          "status": "Questionable",
-          "status_raw": "Questionable"
+          "label": "Game Day",
+          "status": "Game Time Decision",
+          "status_raw": "Game Time Decision"
         }
       ],
       "position": "LS",
@@ -123,16 +85,16 @@
       "team": "Texas Tech",
       "opponent": "Utah",
       "game_date": "2026-12-04",
-      "label": "Update 2",
-      "released_at": "2026-12-04T03:00:00Z"
+      "label": "Game Day",
+      "released_at": "2026-12-04T23:30:00Z"
     },
     {
       "conference": "B12",
       "team": "Utah",
       "opponent": "Texas Tech",
       "game_date": "2026-12-04",
-      "label": "Update 2",
-      "released_at": "2026-12-04T03:00:00Z"
+      "label": "Game Day",
+      "released_at": "2026-12-04T23:30:00Z"
     }
   ]
 }
