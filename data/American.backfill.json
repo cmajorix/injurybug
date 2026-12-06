@@ -15394,310 +15394,6 @@
     },
     {
       "conference": "American",
-      "team": "North Texas",
-      "player": "Aaden Little",
-      "number": "31",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Amarion Berry",
-      "number": "98",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Avion Carter",
-      "number": "99",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Caden Jenkins",
-      "number": "8",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Chaston Ditta",
-      "number": "9",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Colin Page",
-      "number": "22",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Corri Milliner",
-      "number": "0",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Drew Clemens",
-      "number": "85",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Josiah Martin",
-      "number": "6",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Questionable",
-          "status_raw": "Questionable"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Julian Knox Sr.",
-      "number": "22",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Kailer Pettijohn",
-      "number": "40",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Kyle Koch",
-      "number": "14",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Questionable",
-          "status_raw": "Questionable"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Roberto Rodriguez",
-      "number": "97",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Shandon King",
-      "number": "8",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Taye Seymore",
-      "number": "2",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "North Texas",
-      "player": "Zach Johnson",
-      "number": "27",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
       "team": "Rice",
       "player": "Ben Grice",
       "number": "6",
@@ -16956,177 +16652,6 @@
       "player": "Nigel Tate",
       "number": "8",
       "opponent": "Temple",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Brandon Tucker",
-      "number": "4",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Questionable",
-          "status_raw": "Questionable"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Bryson Donnell",
-      "number": "22",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Chris Bryson II",
-      "number": "16",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "DJ Allen Jr.",
-      "number": "15",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Darrell Jones",
-      "number": "74",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Questionable",
-          "status_raw": "Questionable"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "James Walley Jr.",
-      "number": "34",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Questionable",
-          "status_raw": "Questionable"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Johnny Bowens III",
-      "number": "19",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Marcellus Wilkerson",
-      "number": "12",
-      "opponent": "North Texas",
-      "game_date": "2026-11-14",
-      "week": 11,
-      "updates": [
-        {
-          "label": "Game Day",
-          "status": "Out",
-          "status_raw": "Out"
-        }
-      ],
-      "position": null,
-      "injury": null,
-      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "player": "Mykha Green",
-      "number": "23",
-      "opponent": "North Texas",
       "game_date": "2026-11-14",
       "week": 11,
       "updates": [
@@ -24131,6 +23656,614 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Aaden Little",
+      "number": "31",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Amarion Berry",
+      "number": "98",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Avion Carter",
+      "number": "99",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Caden Jenkins",
+      "number": "8",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Chaston Ditta",
+      "number": "9",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Chris Jimerson Jr.",
+      "number": "12",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Colin Page",
+      "number": "22",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Corri Milliner",
+      "number": "0",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Drew Clemens",
+      "number": "85",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Josiah Martin",
+      "number": "6",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Julian Knox Sr.",
+      "number": "22",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Kailer Pettijohn",
+      "number": "40",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Kyle Koch",
+      "number": "14",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Michael Taylor II",
+      "number": "48",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Neto Umeozulu",
+      "number": "72",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Roberto Rodriguez",
+      "number": "97",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Shandon King",
+      "number": "8",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Taye Seymore",
+      "number": "2",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Tayven Jackson",
+      "number": "2",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "player": "Zach Johnson",
+      "number": "27",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "A'Marion Peterson",
+      "number": "28",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Brandon Tucker",
+      "number": "4",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Bryson Donnell",
+      "number": "22",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Chris Bryson II",
+      "number": "16",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "DJ Allen Jr.",
+      "number": "15",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Darrell Jones",
+      "number": "74",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "David Amador II",
+      "number": "0",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "James Walley Jr.",
+      "number": "34",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Johnny Bowens III",
+      "number": "19",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Marcellus Wilkerson",
+      "number": "12",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Mekhi Anderson",
+      "number": "4",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "player": "Mykha Green",
+      "number": "23",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -24752,14 +24885,6 @@
     },
     {
       "conference": "American",
-      "team": "North Texas",
-      "opponent": "UTSA",
-      "game_date": "2026-11-14",
-      "label": "Game Day",
-      "released_at": null
-    },
-    {
-      "conference": "American",
       "team": "Rice",
       "opponent": "Tulane",
       "game_date": "2026-11-14",
@@ -24794,14 +24919,6 @@
       "conference": "American",
       "team": "UAB",
       "opponent": "Temple",
-      "game_date": "2026-11-14",
-      "label": "Game Day",
-      "released_at": null
-    },
-    {
-      "conference": "American",
-      "team": "UTSA",
-      "opponent": "North Texas",
       "game_date": "2026-11-14",
       "label": "Game Day",
       "released_at": null
@@ -25027,6 +25144,22 @@
       "team": "UAB",
       "opponent": "North Texas",
       "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "American",
+      "team": "North Texas",
+      "opponent": "UTSA",
+      "game_date": "2026-12-05",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "American",
+      "team": "UTSA",
+      "opponent": "North Texas",
+      "game_date": "2026-12-05",
       "label": "Game Day",
       "released_at": null
     }

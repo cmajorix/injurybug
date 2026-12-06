@@ -38248,6 +38248,329 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Charlton Goodell",
+      "number": "96",
+      "opponent": "Toledo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Dylan Cleary",
+      "number": "38",
+      "opponent": "Toledo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Elijah Holmes",
+      "number": "16",
+      "opponent": "Toledo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Ramari Taylor",
+      "number": "8",
+      "opponent": "Toledo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Brian Mahoney III",
+      "number": "72",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Cam Gwinn",
+      "number": "41",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Corey Smith",
+      "number": "20",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Dane Nauman",
+      "number": "27",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Emilio Duran",
+      "number": "36",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Grant Zimmerly",
+      "number": "63",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Ibrahim Traore",
+      "number": "55",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Laith Shamma",
+      "number": "91",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Langston Long",
+      "number": "6",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Nathan Gersh",
+      "number": "36",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Sam Smith Jr.",
+      "number": "28",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Stephen Gales",
+      "number": "65",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Trenton Jones",
+      "number": "2",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
+      "week": 14,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -39496,6 +39819,22 @@
       "team": "Sacramento St.",
       "opponent": "Hawaii",
       "game_date": "2026-11-28",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "opponent": "Toledo",
+      "game_date": "2026-12-05",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "opponent": "Buffalo",
+      "game_date": "2026-12-05",
       "label": "Game Day",
       "released_at": null
     }
