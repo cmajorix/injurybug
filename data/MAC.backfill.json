@@ -38571,6 +38571,101 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Dylan Cleary",
+      "number": "38",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
+      "week": 16,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Elijah Holmes",
+      "number": "16",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
+      "week": 16,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Jack Garbolino",
+      "number": "52",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
+      "week": 16,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Nino Francavilla",
+      "number": "74",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
+      "week": 16,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "player": "Ramari Taylor",
+      "number": "8",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
+      "week": 16,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -39835,6 +39930,14 @@
       "team": "Toledo",
       "opponent": "Buffalo",
       "game_date": "2026-12-05",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Buffalo",
+      "opponent": "North Texas",
+      "game_date": "2026-12-15",
       "label": "Game Day",
       "released_at": null
     }
