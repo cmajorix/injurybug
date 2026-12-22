@@ -79,14 +79,14 @@ class HDIntelScraper(BaseScraper):
         return self._post("get-archive-public")
 
     def parse(self, raw: Any) -> ParseResult:
-        # {game_id: game}; each game lists both teams' full rosters for one report (ReportType).
+        # {game_id: game}; each game lists its teams' full rosters for one report (ReportType).
         result = ParseResult()
         rows_seen = unparsed = 0
         for game_id, game in raw.items():
             if game["ReportType"] == PENDING:
                 continue  # not released: no team report, so its players aren't presumed available
             teams = game["games"]
-            if len(teams) != 2:
+            if len(teams) not in (1, 2):
                 raise ValueError(f"game {game_id} has {len(teams)} teams")
             label = game["ReportType"]
             game_date = game["footer"]["date"]
@@ -97,8 +97,11 @@ class HDIntelScraper(BaseScraper):
                     f"{game.get('postedTime')!r} {game.get('conferenceTimeZone')!r}"
                 )
 
-            for team, other in ((teams[0], teams[1]), (teams[1], teams[0])):
-                team_name, opponent = team["teamName"], other["teamName"]
+            for i, team in enumerate(teams):
+                team_name = team["teamName"]
+                # Bowls list only the conference's own team and never name the opponent. The archive
+                # does, so the daily backfill fills it in after the game.
+                opponent = teams[1 - i]["teamName"] if len(teams) == 2 else None
                 result.team_reports.append(TeamReport(
                     conference=self.conference,
                     team=team_name,
