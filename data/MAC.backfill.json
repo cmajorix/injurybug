@@ -38666,6 +38666,443 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "August Johanningsmeier",
+      "number": "88",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Austin Alexander",
+      "number": "4",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Aveion Chenault",
+      "number": "2",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Braden Steely",
+      "number": "19",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Brenden Anes",
+      "number": "0",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Broc Lowry",
+      "number": "12",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Daeh McCullough",
+      "number": "14",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Emazon Littlejohn",
+      "number": "1",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Enese Tonga",
+      "number": "35",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Harper Hughes",
+      "number": "80",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "JR Hays",
+      "number": "27",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Jalen Buckley",
+      "number": "6",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Jeremy Schleicher",
+      "number": "65",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Jermar McCarter",
+      "number": "11",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Joey Pope",
+      "number": "6",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Joshua Franklin",
+      "number": "1",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Justyce Betts",
+      "number": "5",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Micah Davis",
+      "number": "18",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Noah Bishop",
+      "number": "97",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Ofa \"Lolo\" Mataele",
+      "number": "24",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Ryan Westrich",
+      "number": "67",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Scoop Gardner Jr.",
+      "number": "2",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "player": "Trey Petty",
+      "number": "10",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -39938,6 +40375,14 @@
       "team": "Buffalo",
       "opponent": "North Texas",
       "game_date": "2026-12-15",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Western Mich.",
+      "opponent": "Texas St.",
+      "game_date": "2026-12-21",
       "label": "Game Day",
       "released_at": null
     }
