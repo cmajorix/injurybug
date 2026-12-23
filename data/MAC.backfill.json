@@ -39103,6 +39103,1013 @@
       "position": null,
       "injury": null,
       "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Adrian Walker Jr.",
+      "number": "6",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Amariyun Knighten",
+      "number": "0",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Anthony Ludington",
+      "number": "49",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Bai Jobe",
+      "number": "22",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Blayne Myrick",
+      "number": "15",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Brady Simmons",
+      "number": "2",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Brayden Boeing",
+      "number": "89",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Braylon Isom",
+      "number": "18",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Brian Beidatsch",
+      "number": "76",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "CJ Castner",
+      "number": "88",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Cade Yacamelli",
+      "number": "20",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Carl Jenkins",
+      "number": "2",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Chancellor Sparks",
+      "number": "22",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "David McComb",
+      "number": "16",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Devin Hyatt",
+      "number": "4",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Eli Coppess",
+      "number": "26",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Eric Karner",
+      "number": "83",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Greg Smith Jr.",
+      "number": "74",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Harrison Brewster",
+      "number": "33",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Jackson Pons",
+      "number": "2",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Jonathan Stangl",
+      "number": "79",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Kaleb Martin",
+      "number": "12",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Keith Reynolds",
+      "number": "5",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Kris Manu",
+      "number": "72",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Logan Howell",
+      "number": "93",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Malcolm McCain",
+      "number": "3",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Max Deckard",
+      "number": "38",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Michael Parrish",
+      "number": "80",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Mychal Yharbrough",
+      "number": "24",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "OJ Alexander",
+      "number": "99",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Roosevelt Andrews III",
+      "number": "92",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Shaun Shahu",
+      "number": "77",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Thomas Gotkowski",
+      "number": "13",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Trey Zvonar",
+      "number": "85",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "player": "Will Pressley",
+      "number": "14",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Ahmad Carwise",
+      "number": "74",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "CJ Miller",
+      "number": "22",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Cam Gwinn",
+      "number": "41",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Dane Nauman",
+      "number": "27",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Emilio Duran",
+      "number": "36",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Grant Zimmerly",
+      "number": "63",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Ibrahim Traore",
+      "number": "55",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Isaac Zay",
+      "number": "44",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Israel Petite",
+      "number": "23",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "John Alan Richter",
+      "number": "6",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Laith Shamma",
+      "number": "91",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Langston Long",
+      "number": "6",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Nathan Gersh",
+      "number": "36",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Sam Smith Jr.",
+      "number": "28",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Stephen Gales",
+      "number": "65",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Terrell Crosby Jr.",
+      "number": "5",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Questionable",
+          "status_raw": "Questionable"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Trenton Jones",
+      "number": "2",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "player": "Zach Johnson",
+      "number": "90",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
+      "week": 17,
+      "updates": [
+        {
+          "label": "Game Day",
+          "status": "Out",
+          "status_raw": "Out"
+        }
+      ],
+      "position": null,
+      "injury": null,
+      "source_url": "https://app.hdintelligence.com/api/get-archive-public"
     }
   ],
   "team_reports": [
@@ -40383,6 +41390,22 @@
       "team": "Western Mich.",
       "opponent": "Texas St.",
       "game_date": "2026-12-21",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Miami (OH)",
+      "opponent": "Delaware",
+      "game_date": "2026-12-22",
+      "label": "Game Day",
+      "released_at": null
+    },
+    {
+      "conference": "MAC",
+      "team": "Toledo",
+      "opponent": "Ga. Southern",
+      "game_date": "2026-12-22",
       "label": "Game Day",
       "released_at": null
     }
